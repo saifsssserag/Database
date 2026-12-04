@@ -6,7 +6,7 @@ body {
 }
 .b1 {
   position:relative;
-  left:195px;
+  left:0px;
 }
 .b1:hover {
   background-color:green;
