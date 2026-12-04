@@ -1,0 +1,56 @@
+body {
+  background-color:lightblue;
+}
+.cw {
+  color:white;
+}
+.b1 {
+  position:relative;
+  left:195px;
+}
+.b1:hover {
+  background-color:green;
+  transition:1s;
+}
+#error {
+  margin:0;
+  padding:0;
+}
+#errer:empty {
+  display:none;
+}
+#error2 {
+  margin:0;
+  padding:0;
+}
+#error2:empty {
+  display:none;
+}
+#error3 {
+  margin:0;
+  padding:0;
+}
+#error3:empty {
+  display:none;
+}
+#error4 {
+  margin:0;
+  padding:0;
+}
+#error4:empty {
+  display:none;
+}
+#error5 {
+  margin:0;
+  padding:0;
+}
+#error5:empty {
+  display:none;
+}
+#error6 {
+  margin:0;
+  padding:0;
+}
+#error:empty {
+  display:none;
+}
